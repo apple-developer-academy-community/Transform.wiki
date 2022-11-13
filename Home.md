@@ -1,1 +1,2 @@
-Welcome to the Transform wiki!
+반가워요.
+트랜스폼 위키입니다.
