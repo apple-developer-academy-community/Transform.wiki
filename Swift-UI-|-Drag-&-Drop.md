@@ -34,8 +34,10 @@ onDrop은 정의된 delegate가 제어하는 행동을 사용해 끌어서 놓�
 
 ### ondrop 의 세 가지 매개변수
 - supportedConentType - Uniform Type Identifier(UTI)
+
   타입이 있는 엔티티 클래스를 식별하는 문자열입니다. 
 - delegate (보낼 곳, 받을 곳)
+
   DropDelegate 프로토콜을 따르는 타입입니다. 이 대리자는 드롭 동작을 완전히 제어합니다.
 
 ```
