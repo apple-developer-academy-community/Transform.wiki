@@ -87,5 +87,7 @@ struct DragAndDropExample: View {
 ```
 
 
-
+# 참고
+- https://swiftwithmajid.com/2020/04/01/drag-and-drop-in-swiftui/
+- https://medium.com/devtechie/drag-drop-in-swiftui-360daa67925
 
