@@ -15,7 +15,7 @@
 VStack과 비슷한 역할을 하는 Struct입니다.
 
 다음과 같이 VStack 처럼 사용할 수 있으며, 이 경우 VStack과 가장 큰 차이점은 Group은 11개 이상의 child를 가질 수 있다는 점 입니다.
-```
+``` swift
 Group {
     Text("SwiftUI")
     Text("Combine")
@@ -25,7 +25,7 @@ Group {
 ```
 
 View Builder를 사용하여 뷰 그룹을 작성하기 때문에 Group의 이니셜라이저를 사용하여 조건부에서 다른 종류의 뷰를 생성한 다음 선택적으로 수정자를 적용할 수 있습니다. 
-```
+``` swift
 Group {
     if isLoggedIn {
         WelcomeView()
@@ -49,7 +49,7 @@ HStack은 생성자에 @ViewBuilder content 파라미터(Closure타입)가 있�
 
 이 처럼 커스텀으로 파라미터를 받는 생성자를 정의할 때 사용할 수 있습니다.
 
-```
+``` swift
 struct CustomHStack<Content>: View where Content: View {
     
     let content: () -> Content
@@ -74,7 +74,7 @@ struct CustomHStack<Content>: View where Content: View {
 
 computed property 가 너무 길어지거나 Method로 빼고 싶은 경우에 다음과 같이 쓸 수 있다.
 
-```
+``` swift
 struct ContentView: View {
                 
     var body: some View {
@@ -107,7 +107,7 @@ struct ContentView: View {
 
 # 예제 코드
 
-```
+``` swift
 // 2022-08-03: updated to work by following "Bringing robust navigation structure to your SwiftUI app"
 // https://developer.apple.com/documentation/swiftui/bringing_robust_navigation_structure_to_your_swiftui_app
 // Tested with Xcode Version 14.0 beta 4 (iOS 16.0 beta 4)
