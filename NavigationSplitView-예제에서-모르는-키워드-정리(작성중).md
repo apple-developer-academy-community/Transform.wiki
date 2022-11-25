@@ -3,8 +3,6 @@
 
 예제 코드에서 키워드를 뽑아냈으며 헷갈리거나 모르는 개념을 정리해봤습니다.
 
-코드는 예제로 만들어져있는 것을 그대로 가지고 왔습니다.
-
 # 목차
 - [Group](https://github.com/apple-developer-academy-community/Transform/wiki/_new?wiki%5Bname%5D=_Sidebar#group)
 - [ViewBuilder](https://github.com/apple-developer-academy-community/Transform/wiki/_new?wiki%5Bname%5D=_Sidebar#viewbuilder)
