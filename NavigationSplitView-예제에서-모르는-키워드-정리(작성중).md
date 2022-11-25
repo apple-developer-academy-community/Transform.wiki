@@ -50,7 +50,7 @@ HStack은 생성자에 @ViewBuilder content 파라미터(Closure타입)가 있�
 이 처럼 커스텀으로 파라미터를 받는 생성자를 정의할 때 사용할 수 있습니다.
 
 ```
-struct ZeddHStack<Content>: View where Content: View {
+struct CustomHStack<Content>: View where Content: View {
     
     let content: () -> Content
     let color: Color
